@@ -1,0 +1,21 @@
+domain,price,niche,notes
+nytimes.com,750,news,Premium publisher quote
+techcrunch.com,500,startups,High authority tech placement
+forbes.com,900,business,Expensive business contributor pitch
+medium.com,180,general,Open publishing platform
+github.com,250,developer tools,Potential profile or repo link
+wikipedia.org,0,reference,Control domain not for paid placement
+producthunt.com,220,saas,Launch ecosystem placement
+indiehackers.com,175,startups,Founder community
+hubspot.com,420,marketing,B2B marketing blog
+moz.com,350,seo,SEO industry publication
+searchenginejournal.com,475,seo,Search marketing publication
+neilpatel.com,325,marketing,Marketing blog
+shopify.com,400,ecommerce,Ecommerce authority
+webflow.com,300,web design,Design and no-code audience
+zapier.com,360,automation,SaaS integration audience
+semrush.com,390,seo,SEO tool site
+ahrefs.com,390,seo,SEO tool site
+buffer.com,260,social media,Marketing SaaS blog
+mailchimp.com,280,email marketing,Email platform blog
+example.com,100,general,Known test domain
